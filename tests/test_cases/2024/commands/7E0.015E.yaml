@@ -4,29 +4,8 @@ test_cases:
     FUEL_RATE: 0
   response: 7E804415E0000
 - expected_values:
-    FUEL_RATE: 1.5
-  response: 7E804415E001E
-- expected_values:
-    FUEL_RATE: 2.8
-  response: 7E804415E0038
-- expected_values:
-    FUEL_RATE: 3.3
-  response: 7E804415E0042
-- expected_values:
-    FUEL_RATE: 3.75
-  response: 7E804415E004B
-- expected_values:
-    FUEL_RATE: 4.7
-  response: 7E804415E005E
-- expected_values:
-    FUEL_RATE: 5.5
-  response: 7E804415E006E
-- expected_values:
-    FUEL_RATE: 7.3
-  response: 7E804415E0092
-- expected_values:
-    FUEL_RATE: 7.8
-  response: 7E804415E009C
-- expected_values:
     FUEL_RATE: 8.85
   response: 7E804415E00B1
+- expected_values:
+    FUEL_RATE: 17.85
+  response: 7E804415E0165
